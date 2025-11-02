@@ -1,0 +1,1 @@
+rootProject.name = "jena-ontapi-i3556"
